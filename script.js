@@ -15,7 +15,7 @@ document.getElementById('loginButton').addEventListener('click', function(e){
   
 
   if(mobileNumberValueConverted === mobileNumber && pinNumberValueConverted === pinNumber){
-    window.location.href="../home.html"
+    window.location.href="./home.html"
   }
   else{
     alert('Invalid information')
